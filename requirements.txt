@@ -9,5 +9,5 @@ statsmodels==0.15.0
 arch==9.0.0
 matplotlib==3.10.0
 tensorflow==2.21.0
-torch==TORCH_VERSION
-chronos-forecasting==CHRONOS_VERSION
+torch==2.14.1
+chronos-forecasting==3.0.0
