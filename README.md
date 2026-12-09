@@ -9,7 +9,18 @@ AI for Finance – Capstone Project (Type A, Free Application) - Anaïs Ben Amor
 Can machine learning make a capital-constrained iBuyer viable, and is it needed at all? The notebook simulates an
 iBuyer in the 100 largest US metros (buy one typical home per metro and month if forecast growth beats a 5% cost
 plus 12 months of financing; at most 6 homes per metro; sell after 12 months) and compares machine-learning
-forecasts with two benchmarks fixed in advance: naive momentum, and naive momentum with a mortgage-rate filter.
+forecasts with two benchmarks fixed in advance: historical momentum ("Naive" in the notebook), and historical
+momentum with a mortgage-rate filter.
+
+## Repository contents
+
+| File | Content |
+|---|---|
+| `Ben_Amor_Anais_Capstone_Manuscript.pdf` | Manuscript |
+| `Ben_Amor_Anais_Capstone_Presentation.pptx` | Defense presentation |
+| `AI_for_Finance_Zillow_Offers_Capstone_Project.ipynb` | Notebook with the saved outputs reported in the manuscript |
+| `requirements.txt` | Pinned package versions |
+| `zillow_zhvi_metro.csv`, `freddie_mac_mortgage30.csv`, `fhfa_hpi_master.csv` | Input data (frozen October 2026 vintage) |
 
 ## How to run
 
@@ -20,7 +31,8 @@ forecasts with two benchmarks fixed in advance: naive momentum, and naive moment
    cell installs `arch` and `chronos-forecasting` if they are missing.
 3. Local install: `pip install -r requirements.txt` (Python 3.11 or later; the reported run used Python 3.13), then run the notebook with Jupyter.
 
-Run time: about 25 minutes on a CPU.
+Run time: about 35 minutes on a standard Colab CPU runtime (in the reported run, the main walk-forward step took
+1,634 seconds and Chronos-Bolt 264 seconds).
 
 ## Reproducibility
 
