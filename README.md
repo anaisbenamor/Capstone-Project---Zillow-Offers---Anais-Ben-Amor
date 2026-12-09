@@ -16,8 +16,6 @@ momentum with a mortgage-rate filter.
 
 | File | Content |
 |---|---|
-| `Ben_Amor_Anais_Capstone_Manuscript.pdf` | Manuscript |
-| `Ben_Amor_Anais_Capstone_Presentation.pptx` | Defense presentation |
 | `AI_for_Finance_Zillow_Offers_Capstone_Project.ipynb` | Notebook with the saved outputs reported in the manuscript |
 | `requirements.txt` | Pinned package versions |
 | `zillow_zhvi_metro.csv`, `freddie_mac_mortgage30.csv`, `fhfa_hpi_master.csv` | Input data (frozen October 2026 vintage) |
