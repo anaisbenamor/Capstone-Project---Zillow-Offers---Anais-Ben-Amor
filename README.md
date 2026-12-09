@@ -13,11 +13,12 @@ forecasts with two benchmarks fixed in advance: naive momentum, and naive moment
 
 ## How to run
 
-1. Put the three data files in `data/` (or next to the notebook). If they are missing, the notebook downloads them
-   from the official sources below.
+1. The three data files are in this repository (the frozen October 2026 vintage used in the report). The notebook reads
+   them from `data/` or next to the notebook; if they are missing (for example when opened in Colab), it downloads them
+   from this repository first and from the official sources below only as a fallback.
 2. Click the **Open in Colab** button above (or open `AI_for_Finance_Zillow_Offers_Capstone_Project.ipynb` in Google Colab) and choose **Runtime → Run all**. No manual steps: the first
    cell installs `arch` and `chronos-forecasting` if they are missing.
-3. Local install: `pip install -r requirements.txt` (Python 3.10 or later), then run the notebook with Jupyter.
+3. Local install: `pip install -r requirements.txt` (Python 3.11 or later; the reported run used Python 3.13), then run the notebook with Jupyter.
 
 Run time: about 25 minutes on a CPU.
 
@@ -37,6 +38,23 @@ Run time: about 25 minutes on a CPU.
 
 Outputs: every table in `results/`, every figure in `figures/`, the headline numbers quoted in the report in
 `results/key_numbers.json`.
+
+## Notebook ↔ manuscript
+
+"Naive" in the notebook is the *historical momentum* benchmark in the manuscript; "metros" are its "cities".
+
+| Manuscript | Notebook output |
+|---|---|
+| Table 1 (inputs) | Section 4 |
+| Table 2 (forecast accuracy) | `table3_accuracy.csv` |
+| Table 3 (capital-limited iBuyer) | `table4_backtest.csv` |
+| Table 4 (event study) | `table8_event_study.csv` |
+| Tables A1, A2, A3 | `table10_robustness.csv` + `table10b_rate_gap.csv`, `table5_significance.csv`, `table9_sensitivity.csv` |
+| Figures 1, 2, 3 | `fig1_forecasts.png`, `fig2_pnl.png`, `fig4_importance.png` |
+
+The data files in the repository are the official files renamed: `zillow_zhvi_metro.csv` (Zillow
+`Metro_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv`), `freddie_mac_mortgage30.csv` (`PMMS_history.csv`) and
+`fhfa_hpi_master.csv` (`hpi_master.csv`).
 
 ## Notebook structure
 
